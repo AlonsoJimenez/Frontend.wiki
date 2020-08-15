@@ -1,0 +1,2 @@
+## Grafo.
+Un grafo es una estructura de tipo abstracto (de datos) basada en nodos y aristas. Los nodos corresponden a los datos almacenados mientras que las aristas a las conexiones que hay entre los nodos del grafo. Los grafos pueden variar muchísimo entre sí dependiendo de su uso o implementación. En el caso del grafo implementado, consta de dirección y peso o distancia en las aristas, por lo que quien empieza la arista y quien la recibe definen su dirección, además se almacena la distancia correspondiente a cada una de las aristas. 
