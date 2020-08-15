@@ -1,0 +1,2 @@
+## Railspot
+Corresponde a una aplicación web que permite al usuario mediante su cédula comprar tickets para viajes en tren. En la página se puede visualizar datos como las rutas, estaciones, precios y distancia. Además, el administrador de la página puede agregar o eliminar rutas y estaciones, también se pueden verificar las reservaciones actuales y guardarlas en un Json para su futuro uso en los trenes. Esta aplicación web también necesita de un Backend hecho en Java. 
