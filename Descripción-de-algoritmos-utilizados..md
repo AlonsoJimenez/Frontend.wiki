@@ -1,0 +1,2 @@
+## Dijkstra
+Corresponde a uno de los algorítmos para encontrar el camino más corto. Este va guardando la distancia más corta que encuentra hacia cada uno de los nodos del grafo, además de guardar el nodo anterior que permitió llegar al actual con dicha distancia, excepto claro por el punto de partida, que no tiene un nodo "anterior" y su distancia corresponde a 0 una vez que el algoritmo verifica dicho nodo. A diferencia de otros algoritmos similares, Dijkstra siempre encuentra el camino más corto. 
