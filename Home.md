@@ -1,6 +1,6 @@
 ---
 
-# Proyecto CookTime!
+# Proyecto Railspot
 ## Proyecto 3 de Análisis y Estructuras de Datos I
 
 ---
